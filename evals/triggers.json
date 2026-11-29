@@ -1,0 +1,27 @@
+{
+  "skill_name": "mineru",
+  "positive": [
+    {"id": "pos-1", "query": "帮我把这个 PDF 转成 Markdown 文件", "should_trigger": true},
+    {"id": "pos-2", "query": "Use MinerU to convert report.pdf to report.md", "should_trigger": true},
+    {"id": "pos-3", "query": "把网页保存的 sample.html 转成干净的 md 文档", "should_trigger": true},
+    {"id": "pos-4", "query": "将这几张 PNG 截图里的表格和文字提取成 Markdown", "should_trigger": true},
+    {"id": "pos-5", "query": "运行 mineru parse 报错：本地 mineru 服务未运行，怎么解决", "should_trigger": true},
+    {"id": "pos-6", "query": "mineru 转出来的 PDF 怎么只有前 10 页，帮我转全量", "should_trigger": true},
+    {"id": "pos-7", "query": "mineru 提示 No basic, standard, or advanced engine available 怎么办", "should_trigger": true},
+    {"id": "pos-8", "query": "Convert scanned.pdf and slide.jpg into markdown using mineru", "should_trigger": true}
+  ],
+  "near_miss": [
+    {"id": "neg-1", "query": "把这个 Markdown 文件导出成 PDF", "should_trigger": false},
+    {"id": "neg-2", "query": "Generate a PNG architecture diagram from this code", "should_trigger": false},
+    {"id": "neg-3", "query": "帮我用 pandoc 把 README.md 转成 docx", "should_trigger": false},
+    {"id": "neg-4", "query": "用 Python PIL 给这张 PNG 图片加水印", "should_trigger": false},
+    {"id": "neg-5", "query": "Check if MinerU is installed on my machine", "should_trigger": false},
+    {"id": "neg-6", "query": "帮我写一个 HTML 页面预览组件", "should_trigger": false},
+    {"id": "neg-7", "query": "用 Chrome 打开知网下载这篇论文的 PDF", "should_trigger": false},
+    {"id": "neg-8", "query": "Format this markdown table and fix lint warnings", "should_trigger": false}
+  ],
+  "holdout": [
+    {"id": "hold-pos-1", "query": "用 MinerU 把这份扫描版合同 PDF 转成 md", "should_trigger": true},
+    {"id": "hold-neg-1", "query": "Convert this Markdown report to HTML slides", "should_trigger": false}
+  ]
+}
